@@ -1,0 +1,15 @@
+
+#order {
+  scroll-margin-top: 80px;
+}
+
+img.slide {
+  height: 90vh;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  img.slide {
+    height: 40vh;
+  }
+}
